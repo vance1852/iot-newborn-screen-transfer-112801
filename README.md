@@ -14,3 +14,7 @@ booking 对应实际场地与能力，probe_move 是可核对的实物转借。q
 设备信封每行包含 cursor、device、event 和 payload。cursor 从 1 开始，表示消息到达顺序；设备自身的时刻、序列和身份保留在 payload。可能晚到的现场消息按样本中的到达顺序回放。
 
 GET /events 的 after 参数是最后读到的 cursor，缺省为 0，limit 在 1 到 250 之间。返回 events 以及可供下次读取的 after。POST /outbox 接收包含 device 和 payload 的 JSON 对象，返回 HTTP 202 表示发件已记入本地文件。实际设备的接收、读回和动作由各设备输入提供。
+
+## 补充现场字段
+
+方案的 same_visit 为真时，要求左右侧能在同一个到场窗接续。capacity 给出该点位、探头及有效时间内可办理的侧。booking 中的 visit 为现场确认过的到场单号。

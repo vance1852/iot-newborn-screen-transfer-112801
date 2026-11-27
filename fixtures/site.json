@@ -6,7 +6,7 @@
     },
     "Y2": {
       "subject": "N2",
-      "plan": "A"
+      "plan": "B"
     }
   },
   "plans": {
@@ -23,7 +23,24 @@
       "quality_min": 30,
       "result_manual": [
         "M"
-      ]
+      ],
+      "same_visit": false
+    },
+    "B": {
+      "sides": [
+        "L",
+        "R"
+      ],
+      "probe_family": "P",
+      "join_sites": [
+        "birth",
+        "follow"
+      ],
+      "quality_min": 30,
+      "result_manual": [
+        "M"
+      ],
+      "same_visit": true
     }
   },
   "sites": {

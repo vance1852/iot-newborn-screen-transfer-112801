@@ -8,7 +8,7 @@
 {"cursor":8,"device":"probe","event":"offline","payload":{"probe":"P11","boot":1}}
 {"cursor":9,"device":"operator","event":"not_sure_started","payload":{"case":"Y1","side":"R","probe":"P11","after":21}}
 {"cursor":10,"device":"site","event":"probe_move","payload":{"probe":"P11","from":"birth","to":"follow","at":55}}
-{"cursor":11,"device":"desk","event":"intake","payload":{"case":"Y2","subject":"N2","plan":"A"}}
+{"cursor":11,"device":"desk","event":"intake","payload":{"case":"Y2","subject":"N2","plan":"B"}}
 {"cursor":12,"device":"site","event":"booking","payload":{"case":"Y2","site":"birth","booth":"B1","probe":"P11","sides":["L","R"]}}
 {"cursor":13,"device":"site","event":"booking","payload":{"case":"Y1","site":"follow","booth":"F2","probe":"P21","sides":["R"]}}
 {"cursor":14,"device":"probe","event":"online","payload":{"probe":"P11","boot":1}}
@@ -19,4 +19,7 @@
 {"cursor":19,"device":"probe","event":"attempt","payload":{"probe":"P21","boot":3,"attempt":1,"side":"R","interval":[75,91],"result":"K","cal":"C2"}}
 {"cursor":20,"device":"desk","event":"issue","payload":{"case":"Y1","receipt":"K11","attempts":["P11/1/8","P21/3/1"]}}
 {"cursor":21,"device":"probe","event":"qual_correction","payload":{"cal":"C1","probe":"P11","valid_s":[8,20],"quality":12}}
-{"cursor":22,"device":"site","event":"booking","payload":{"case":"Y2","site":"birth","booth":"B1","probe":"P12","sides":["L","R"]}}
+{"cursor":22,"device":"site","event":"capacity","payload":{"site":"birth","booth":"B1","probe":"P12","valid_s":[98,119],"sides":["L"]}}
+{"cursor":23,"device":"site","event":"capacity","payload":{"site":"follow","booth":"F2","probe":"P21","valid_s":[98,119],"sides":["R"]}}
+{"cursor":24,"device":"site","event":"capacity","payload":{"site":"birth","booth":"B1","probe":"P12","valid_s":[120,160],"sides":["L","R"]}}
+{"cursor":25,"device":"site","event":"booking","payload":{"case":"Y2","site":"birth","booth":"B1","probe":"P12","sides":["L","R"],"visit":"VIS2","start_s":125}}
