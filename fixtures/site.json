@@ -1,0 +1,59 @@
+{
+  "cases": {
+    "Y1": {
+      "subject": "N1",
+      "plan": "A"
+    },
+    "Y2": {
+      "subject": "N2",
+      "plan": "A"
+    }
+  },
+  "plans": {
+    "A": {
+      "sides": [
+        "L",
+        "R"
+      ],
+      "probe_family": "P",
+      "join_sites": [
+        "birth",
+        "follow"
+      ],
+      "quality_min": 30,
+      "result_manual": [
+        "M"
+      ]
+    }
+  },
+  "sites": {
+    "birth": {
+      "booths": [
+        "B1"
+      ],
+      "probes": [
+        "P11",
+        "P12"
+      ]
+    },
+    "follow": {
+      "booths": [
+        "F2"
+      ],
+      "probes": [
+        "P21"
+      ]
+    }
+  },
+  "probes": {
+    "P11": "P",
+    "P12": "P",
+    "P21": "P"
+  },
+  "device_channels": [
+    "desk",
+    "operator",
+    "probe",
+    "site"
+  ]
+}
